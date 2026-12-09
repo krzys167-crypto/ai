@@ -5,6 +5,6 @@
   "type": "module",
   "dependencies": {
     "@openai/codex": "0.167.0",
-    "ws": "8.21.0"
+    "ws": "8.23.0"
   }
 }
